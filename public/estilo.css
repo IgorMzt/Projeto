@@ -1,0 +1,22 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f6f2; color: #1d322d; font: 16px/1.5 system-ui,sans-serif }
+header, main { padding: 1rem max(5vw, calc((100vw - 56rem)/2)) }
+header { background: #173b34; color: white; display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+header a { color: white; text-decoration: none; font-weight: 700 }
+main { padding-top: 2rem; padding-bottom: 4rem }
+a { color: #165d50 }
+h1 { line-height: 1.2 }
+.conta { max-width: 25rem; margin: 2rem auto }
+label,small,strong { display: block }
+label { margin-bottom: 1rem; font-weight: 600 }
+input,select,textarea { display: block; width: 100%; padding: .65rem; border: 1px solid #8c9e96; border-radius: .35rem; font: inherit }
+textarea { min-height: 7rem }
+button,.botao { display: inline-block; background: #216857; color: white; border: 0; padding: .65rem 1rem; border-radius: .35rem; font: inherit; cursor: pointer; text-decoration: none }
+.conta a, details { display: block; margin-top: 1.4rem }
+.totais { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0 }
+.totais div,article { padding: 1rem; background: white; border: 1px solid #d6dfda; border-radius: .5rem }
+.totais div { flex: 1 1 8rem }
+strong { font-size: 2rem }
+article { margin-top: .75rem }
+.texto { white-space: pre-wrap }
+main { overflow-wrap: anywhere }
