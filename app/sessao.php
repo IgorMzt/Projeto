@@ -50,7 +50,7 @@ function autenticar(string $acao): never
 {
     $email = strtolower(campo('email', 254));
     $senha = $_POST['senha'] ?? null;
-    if (!filter_var($email, FILTER_VALIDATE_EMAIL) || !is_string($senha) || str_contains($senha, "\0")) {
+    if (!filter_var($email, FILTER_VALIDATE_EMAIL) || !is_string($senha) || strlen($senha) > 72 || str_contains($senha, "\0")) {
         falhar(422, 'Confira o e-mail e a senha.');
     }
     if ($acao === 'cadastrar') {
